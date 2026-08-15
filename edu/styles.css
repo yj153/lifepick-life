@@ -128,3 +128,8 @@ body{
 .sticky-visual.onlyone .sticky-overlay{background:linear-gradient(180deg,transparent,rgba(69,31,95,.95))}
 .mobile-fixed a:first-of-type{background:#75449a!important}
 .mobile-fixed a:last-of-type{background:#51307e!important}
+
+
+/* CPA 신청형 카드 CTA: 고정영역 신청버튼과 동일 */
+.card-cta.cpa{background:#f88a20!important;color:#fff!important}
+.card-cta.cpa:hover{background:#df7414!important}
