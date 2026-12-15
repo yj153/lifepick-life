@@ -1,0 +1,2 @@
+GitHub lifepick-life 저장소 최상위에서 Add file > Upload files를 누른 뒤,
+이 폴더의 nns와 안내파일 전체를 한 번에 드래그하세요.
