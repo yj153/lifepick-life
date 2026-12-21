@@ -1,14 +1,9 @@
-2026-12-21 LifePick 개인회생 SNS 랜딩 PC 우측 고정 CTA·footer 여백 수정
+2026-12-21 밀당PT 원본 PC/모바일 화면 복원 V3
 
-GitHub 저장소: yj153/lifepick-life (main)
-압축 해제 후 recovery/ 폴더를 저장소 루트에 드래그하여 덮어업로드.
+업로드: GitHub yj153/lifepick-life 저장소 루트에 md/ 폴더 업로드
+URL: https://lifepick.life/md/
 
-주소: https://lifepick.life/recovery/
-PC(1024px 이상): 본문 우측에 따라오는 고정 상담 CTA
-모바일/태블릿: 하단 고정 상담 CTA 유지
-문의 하단 불필요한 여백 축소
-
-변경: recovery/index.html (CSS)
-유지: recovery/apply/index.html, recovery/privacy/index.html, recovery/terms/index.html
-알바리치 iframe: https://albarich.com/intro/_frm/index.php?code=Hu1WyViHN6
-Footer: 문의 : mil9bil@gmail.com | 개인정보처리방침 | 이용안내
+원본의 PC/모바일 이미지·전체폭·양옆 색상·하단 정보·고정 신청바 외관을 유지했습니다.
+상담신청바의 항목이나 신청버튼을 누르면 외부 제휴사 제공 폼을 모달로 열며, 실제 개인정보 입력/전송은 제휴사 iframe 안에서 이루어집니다.
+코드: O6g2Erh5xu
+참고: 외부 iframe의 내부 레이아웃은 독립사이트에서 수정할 수 없습니다.

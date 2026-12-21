@@ -1,0 +1,619 @@
+<!doctype html>
+<!DOCTYPE html>
+
+<!-- saved from url=(0025)https://tidnwsns.adpt.kr/ -->
+<html itemscope="" itemtype="https://schema.org/WebPage" lang="ko-KR"><head><meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+
+<meta content="index, follow" name="robots"/>
+<title>이젠 공부도 PT다?! 밀당PT</title>
+<meta content="노베이스(기초)부터 최상위 1등급까지! 1:1온택트 과외, 밀당PT" name="description"/>
+<meta content="이젠 공부도 PT다?! 밀당PT" property="og:title"/>
+<meta content="노베이스(기초)부터 최상위 1등급까지! 1:1온택트 과외, 밀당PT" property="og:description"/>
+<meta content="https://tidnwsns.adpt.kr/landing/23/mildang/files/Mildang_PT_Preview.jpg" property="og:image"/>
+<!-- jQuery & jQuery Modal CDN -->
+
+
+
+
+
+
+<style>
+		/* 기본 초기화 */
+		* { box-sizing: border-box; }
+		html { touch-action: pan-y; overflow-x: hidden; }
+		body { display: block !important; margin: 0; padding: 0; background-color: #333333; }
+		.site-header, .page-header { display: none !important; }
+		img { max-width: 100%; height: auto; vertical-align: middle; }
+
+		/* ========================================== */
+		/* 📱 PC / 모바일 반응형 노출 분기             */
+		/* ========================================== */
+		.elementor-hidden-desktop {
+			display: none !important;
+		}
+
+		@media only screen and (max-width: 767px) {
+			.elementor-hidden-mobile {
+				display: none !important;
+			}
+			.elementor-hidden-desktop {
+				display: block !important;
+			}
+		}
+
+		/* ========================================== */
+		/* DB폼 및 타이머 스타일                      */
+		/* ========================================== */
+		@font-face {
+			font-family: "DS-DIGI";
+			src: url("https://mildang.kr/wp-content/uploads/2024/05/DS-DIGI.TTF") format("woff");
+			font-weight: normal;
+			font-style: normal;
+		}
+
+		/* 팝업 모달 스타일 */
+		.jquery-modal.blocker { z-index: 2000; }
+		.modal.policy { padding: 20px; max-height: 90%; }
+		.modal.policy .modal-inner { max-height: calc((100vh - 48px) * 0.9 - 48px); overflow: auto; }
+		.modal.policy .policy-wrap { display: flex; flex-direction: column; gap: 12px; }
+		#open_privacy_detail { margin-top: 10px; text-decoration: underline; }
+		#open_privacy_detail > span { cursor: pointer; }
+		.modal.policy .policy-title { font-size: 1.1rem; font-weight: bold; }
+		.modal.policy .policy-desc { font-size: 13px; line-height: 1.4; }
+		.policy-button {
+			padding: 8px; display: flex; align-items: center; justify-content: center;
+			font-size: 14px; font-weight: bold; color: white; background-color: black;
+			border-radius: 4px; cursor: pointer; margin-top: 8px;
+		}
+
+		/* 폼 최하단 고정 및 컨테이너 */
+		#md_form_root {
+			position: fixed;
+			bottom: 0;
+			left: 0;
+			right: 0;
+			z-index: 1000;
+			width: 100%;
+			max-width: 1140px;
+			margin: 0 auto;
+			padding: 6px 8px;
+
+			--border-color: #fa7800;
+			--button-color: #fa7800;
+			--button-font-color: #ffffff;
+			--deco-font-color: #fa7800;
+			--bar-color: #fa7800;
+			--bar-bg-color: rgba(144, 144, 144, 0.4);
+		}
+
+		#md_form_inner {
+			width: 100%;
+			padding: 10px 14px;
+			display: flex;
+			flex-direction: column;
+			background-color: white;
+			border: 1px solid var(--border-color);
+			border-radius: 8px;
+			box-shadow: 0 4px 16px rgba(0,0,0,0.3);
+		}
+
+		.upper-decoration {
+			width: 100%;
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+			position: relative;
+		}
+		.upper-decoration-item { display: flex; align-items: center; }
+
+		#benefit_wrap { gap: 4px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+		#benefit_wrap > span { font-size: 13px; font-weight: bold; color: #3b3b3b; }
+		.benefit-item { display: flex; align-items: center; gap: 2px; color: var(--deco-font-color); }
+		.benefit-item h4 { font-size: 11px; margin: 0; font-weight: bold; }
+		.benefit-item h3 { font-size: 13px; font-weight: 800; margin: 0; }
+
+		/* 타이머 기본 스타일 (모바일 우선) */
+		#timer { font-family: "DS-DIGI", monospace, sans-serif; color: #3b3b3b; gap: 2px; }
+		.pannel-group { display: flex; gap: 2px; }
+		.pannel {
+			display: flex; align-items: center; justify-content: center;
+			box-shadow: inset 0px 0px 4px rgba(0,0,0,0.1);
+			background-color: #3b3b3b; color: white; line-height: 1;
+			padding: 2px 1px; font-size: 0.95rem; border-radius: 2px; width: 14px; height: 20px;
+		}
+		.colon, .point { line-height: 1; font-weight: bold; font-size: 1rem; }
+		.colon { margin-top: 2px; }
+		.point { margin-top: 1px; }
+
+		.timer-bar-wrap {
+			margin: 6px 0px; width: 100%; height: 6px;
+			background-color: var(--bar-bg-color); border-radius: 6px; overflow: hidden;
+		}
+		#timer_bar {
+			height: 100%; background-color: var(--bar-color);
+			transition: width 1s linear; width: 100%;
+		}
+
+		/* 인풋/버튼/체크박스 구조 */
+		.md-form-body { display: flex; flex-direction: column; gap: 6px; }
+		.all-input-wrap { width: 100%; display: flex; flex-direction: column; gap: 6px; }
+		
+		/* 모바일: 자녀학년과 연락처 1줄에 50%씩 좌우 분할 */
+		.col-wrap {
+			width: 100%;
+			display: flex;
+			flex-direction: row;
+			gap: 6px;
+		}
+		.col-wrap > select,
+		.col-wrap > input {
+			flex: 1 1 50%;
+			min-width: 0;
+		}
+		
+		.row-input {
+			font-size: 0.85rem; height: 38px !important; background-color: white;
+			color: black; border: 1px solid #777; width: 100%; border-radius: 4px;
+		}
+		input.row-input { padding: 6px 8px !important; }
+		select.row-input { padding: 4px 6px !important; }
+
+		.md-subject-check-wrap {
+			padding: 6px 10px; display: flex; flex-direction: row;
+			align-items: center; justify-content: space-between; border: 1px solid #ccc; border-radius: 4px;
+			white-space: nowrap;
+		}
+		.md-subject-check-header { display: flex; flex-direction: row; align-items: center; gap: 4px; }
+		.md-subject-check-header h6 { font-size: 0.8rem; margin: 0; font-weight: bold; }
+		.md-subject-check-header p { font-size: 0.7rem; color: #777; margin: 0; }
+		.md-subject-check-inner-wrap { display: flex; align-items: center; gap: 10px; }
+		.md-subject-check-item { display: flex; align-items: center; gap: 3px; font-size: 0.82rem; font-weight: bold; }
+		.md-subject-check-item input[type="checkbox"] { width: 16px; height: 16px; margin: 0; }
+
+		#md_form_submit {
+			position: relative; overflow: hidden; width: 100%; height: 44px;
+			display: flex; justify-content: center; align-items: center; gap: 4px;
+			font-weight: bold; font-size: 1.1rem; color: white;
+			background: linear-gradient(to right, #a718ff, #f31473); border: none; border-radius: 4px; cursor: pointer;
+		}
+		#submit_glow {
+			position: absolute; width: 60px; height: 120px;
+			background: linear-gradient(90deg, rgba(255,255,255,0) 0%, #fff 50%, rgba(255,255,255,0) 100%);
+			animation: glow-shine 2s infinite cubic-bezier(0.05, 0.38, 0.74, -0.21);
+			opacity: 0.4;
+		}
+		#md_form_submit > span { color: var(--button-font-color); z-index: 10; line-height: 100%; }
+
+		#button_mask {
+			position: absolute; width: 100%; height: 100%;
+			background-color: var(--button-color); transition: 0.2s ease-in;
+			transform-origin: right; transform: scaleX(1);
+		}
+		#md_form_root[activated] #button_mask { transform: scaleX(0); }
+
+		.md-form-tail {
+			margin-top: 6px; display: flex; align-items: center;
+			justify-content: space-between; flex-direction: row; font-size: 11px;
+		}
+		.md-form-tail .policy-wrap { display: flex; align-items: center; gap: 3px; font-size: 10px; }
+		.md-form-tail .tail-col { display: flex; flex-direction: column; gap: 2px; }
+		.md-form-tail a { font-weight: bold; color: #333; text-decoration: underline; }
+
+		/* ========================================== */
+		/* 🖥️ PC 화면 최적화 (768px 이상)            */
+		/* ========================================== */
+		@media only screen and (min-width: 768px) {
+			#md_form_root { padding: 10px 16px; }
+			#md_form_inner { padding: 12px 20px; }
+
+			/* PC 타이머 패널 높이 32px 및 숫자 폰트 크기 강제 적용 */
+			#md_form_root #timer .pannel {
+				width: 22px !important;
+				height: 32px !important;
+				font-size: 24px !important;
+				line-height: 32px !important;
+				padding: 0 !important;
+				border-radius: 3px !important;
+			}
+			#md_form_root #timer .colon,
+			#md_form_root #timer .point {
+				font-size: 26px !important;
+				line-height: 32px !important;
+				height: 32px !important;
+				display: flex !important;
+				align-items: center !important;
+				margin: 0 1px !important;
+			}
+			#md_form_root #benefit_wrap {
+				gap: 8px !important;
+			}
+			#md_form_root #benefit_wrap > span {
+				font-size: 22px !important;
+			}
+			#md_form_root .benefit-item h4 {
+				font-size: 15px !important;
+			}
+			#md_form_root .benefit-item h3 {
+				font-size: 28px !important;
+				line-height: 32px !important;
+			}
+
+			/* 폼 입력 가로 1열 배치 */
+			.md-form-body {
+				flex-direction: row;
+				align-items: center;
+				gap: 10px;
+			}
+			.all-input-wrap {
+				flex-direction: row;
+				align-items: center;
+				gap: 10px;
+				flex: 1;
+			}
+
+			/* 학년 & 연락처 슬림 축소 */
+			.col-wrap {
+				flex: 1.2;
+				gap: 8px;
+			}
+			.row-input {
+				height: 44px !important;
+				font-size: 0.95rem;
+			}
+
+			/* 과목 선택 영역 한 줄 표시 */
+			.md-subject-check-wrap {
+				min-width: 330px;
+				height: 44px;
+				padding: 0 12px;
+				gap: 12px;
+				justify-content: space-around;
+			}
+			.md-subject-check-header h6 {
+				font-size: 0.85rem;
+			}
+			.md-subject-check-inner-wrap {
+				gap: 14px;
+			}
+			.md-subject-check-item {
+				font-size: 0.9rem;
+			}
+
+			#md_form_submit {
+				width: 210px;
+				height: 44px;
+				font-size: 1.05rem;
+			}
+			.md-form-tail .tail-col {
+				flex-direction: row;
+				gap: 16px;
+			}
+		}
+
+		/* ========================================== */
+		/* 📄 푸터(Footer) 스타일                      */
+		/* ========================================== */
+		.site-custom-footer {
+			background-color: #333333;
+			color: #D3D3D3;
+			padding: 40px 20px 30px;
+			font-family: "Noto Sans KR", sans-serif;
+			max-width: 860px;
+			margin: 0 auto;
+		}
+		.site-custom-footer .footer-logo {
+			width: 180px;
+			margin-bottom: 20px;
+		}
+		.site-custom-footer .footer-info {
+			font-size: 13px;
+			line-height: 1.6;
+			color: #A0A0A0;
+		}
+		.site-custom-footer .footer-info p {
+			margin: 0 0 10px 0;
+		}
+		.site-custom-footer .copyright {
+			font-size: 12px;
+			color: #777777;
+			margin-top: 15px;
+		}
+		@media only screen and (min-width: 768px) {
+			.site-custom-footer { padding: 50px 20px 30px; }
+			.site-custom-footer .footer-grid { display: flex; gap: 40px; }
+		}
+
+		@keyframes glow-shine {
+			from { transform: translateX(-240%) rotateZ(10deg); }
+			to { transform: translateX(240%) rotateZ(10deg); }
+		}
+	</style>
+
+
+
+<style>
+  .imageye-selected {
+    outline: 2px solid black !important;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5) !important;
+  }
+</style><link href="https://lifepick.life/md/" rel="canonical"/><style>
+/* Preserve original full-width artwork and fixed form; actual CPA application in secure provider iframe. */
+body{padding-bottom:0!important}
+#md_form_root{box-sizing:border-box}
+#md_form_root #joinForm input,#md_form_root #joinForm select,#md_form_root #joinForm button{cursor:pointer}
+#md_form_root #joinForm input:focus,#md_form_root #joinForm select:focus{outline:2px solid #fa7800;outline-offset:1px}
+.pt-modal-backdrop{position:fixed;inset:0;z-index:3001;background:rgba(0,0,0,.73);display:none;overflow-y:auto;padding:22px 10px}
+.pt-modal-backdrop[data-open="true"]{display:block}
+.pt-modal-dialog{background:#fff;margin:0 auto;max-width:840px;border-radius:12px;box-shadow:0 18px 80px rgba(0,0,0,.5);overflow:hidden}
+.pt-modal-header{display:flex;align-items:center;justify-content:space-between;background:#fff8f1;padding:12px 16px;color:#34210d;font-weight:800;gap:15px}
+.pt-modal-close{border:0;background:#fa7800;color:white;border-radius:7px;padding:8px 14px;cursor:pointer;font-size:14px;font-weight:800}
+.pt-provider-form{display:block;width:100%;height:410px;min-height:410px;border:0}
+body.pt-modal-open{overflow:hidden}
+/* original source hides modal popups with jquery.modal; use native toggles */
+.modal.policy{display:none;position:fixed;z-index:3100;inset:10vh 10px auto;max-width:560px;margin:auto;background:white;color:#222;border-radius:10px;box-shadow:0 20px 70px #0008;overflow:auto;max-height:80vh}
+.modal.policy[data-visible="true"]{display:block}
+@media(max-width:767px){.pt-modal-backdrop{padding:7px 4px}.pt-provider-form{height:530px;min-height:530px}.pt-modal-header{padding:9px 12px}}
+</style></head>
+<body class="page-template page-template-elementor_header_footer page page-id-11994 elementor-default elementor-template-full-width elementor-kit-6 elementor-page elementor-page-11994">
+<!-- 콘텐츠 이미지 섹션들 -->
+<div class="elementor-section-wrap">
+<!-- 🖥️ PC 전용 콘텐츠 영역 (모바일에서 숨김) -->
+<section class="elementor-section elementor-hidden-mobile" style="background-color:#1B0C0A; text-align:center;">
+<img alt="" loading="lazy" src="https://www.newstopik.com/ADHTML/mildang4/images/p_cont01.png?V=4"/>
+</section>
+<section class="elementor-section elementor-hidden-mobile" style="background-image:linear-gradient(180deg, #1B0C0A 0%, #532B22 100%); text-align:center;">
+<img alt="" loading="lazy" src="https://www.newstopik.com/ADHTML/mildang4/images/p_cont02.png?V=6"/>
+</section>
+<section class="elementor-section elementor-hidden-mobile" style="background-color:#532B22; text-align:center;">
+<img alt="" loading="lazy" src="https://www.newstopik.com/ADHTML/mildang4/images/p_cont03.png?V=4"/>
+</section>
+<!-- 📱 모바일 전용 콘텐츠 영역 (PC에서 숨김) -->
+<section class="elementor-section elementor-hidden-desktop elementor-hidden-tablet" style="background-color:#000; text-align:center;">
+<img alt="" loading="lazy" src="https://www.newstopik.com/ADHTML/mildang4/images/m_cont01.png?v=3"/>
+</section>
+<section class="elementor-section elementor-hidden-desktop elementor-hidden-tablet" style="background-color:#000; text-align:center;">
+<img alt="" loading="lazy" src="https://www.newstopik.com/ADHTML/mildang4/images/m_cont02.png?v=5"/>
+</section>
+<section class="elementor-section elementor-hidden-desktop elementor-hidden-tablet" style="background-color:#000; text-align:center;">
+<img alt="" loading="lazy" src="https://www.newstopik.com/ADHTML/mildang4/images/m_cont03.png?v=3"/>
+</section>
+<!-- 공통 배너: 주말반 -->
+<section class="elementor-section" style="background-color:#FFF0D5; text-align:center; padding:10px 0;">
+<div style="display:flex; justify-content:center; align-items:center; gap:8px;">
+<h1 style="font-size:18px; margin:0; font-weight:bold; color:#211715;"><span style="color:#FF5D00;">주말반</span>도 모집・운영 중</h1>
+<img alt="" src="https://www.newstopik.com/ADHTML/mildang4/images/notice_mp.png" style="width:36px;"/>
+</div>
+</section>
+<!-- 추가 랜딩 이미지들 (🖥️ PC 전용) -->
+<section class="elementor-section elementor-hidden-mobile" style="background:#F88315; text-align:center;">
+<img alt="" loading="lazy" src="https://www.newstopik.com/ADHTML/mildang4/images/p_cont04.png?v=3"/>
+</section>
+<section class="elementor-section elementor-hidden-mobile" style="background:#fff; text-align:center;">
+<img alt="" loading="lazy" src="https://www.newstopik.com/ADHTML/mildang4/images/p_cont05.png"/>
+</section>
+<section class="elementor-section elementor-hidden-mobile" style="background:#FFF6EE; text-align:center;">
+<img alt="" loading="lazy" src="https://www.newstopik.com/ADHTML/mildang4/images/p_cont06.png?v=5"/>
+</section>
+<section class="elementor-section elementor-hidden-mobile" style="background-image:linear-gradient(180deg, #1D1715 0%, #83685E 100%); text-align:center;">
+<img alt="" loading="lazy" src="https://www.newstopik.com/ADHTML/mildang4/images/p_cont07.png?V=5"/>
+</section>
+<section class="elementor-section elementor-hidden-mobile" style="background:#FFF6EE; text-align:center;">
+<img alt="" loading="lazy" src="https://www.newstopik.com/ADHTML/mildang4/images/p_cont08.png?V=2"/>
+</section>
+<section class="elementor-section elementor-hidden-mobile" style="background-image:linear-gradient(180deg, #000000 0%, #241E63 100%); text-align:center;">
+<img alt="" loading="lazy" src="https://www.newstopik.com/ADHTML/mildang4/images/p_cont09.png?v=5"/>
+</section>
+<section class="elementor-section elementor-hidden-mobile" style="background:#241E63; text-align:center;">
+<img alt="" loading="lazy" src="https://www.newstopik.com/ADHTML/mildang4/images/p_cont10.png?v=5"/>
+</section>
+<!-- 추가 랜딩 이미지들 (📱 모바일 전용) -->
+<section class="elementor-section elementor-hidden-desktop elementor-hidden-tablet" style="background:#000; text-align:center;">
+<img alt="" loading="lazy" src="https://www.newstopik.com/ADHTML/mildang4/images/m_cont04.png?v=5"/>
+</section>
+<section class="elementor-section elementor-hidden-desktop elementor-hidden-tablet" style="background:#fff; text-align:center;">
+<img alt="" loading="lazy" src="https://www.newstopik.com/ADHTML/mildang4/images/m_cont05.png"/>
+</section>
+<section class="elementor-section elementor-hidden-desktop elementor-hidden-tablet" style="background:#000; text-align:center;">
+<img alt="" loading="lazy" src="https://www.newstopik.com/ADHTML/mildang4/images/m_cont06.png?v=1"/>
+</section>
+<section class="elementor-section elementor-hidden-desktop elementor-hidden-tablet" style="background:#000; text-align:center;">
+<img alt="" loading="lazy" src="https://www.newstopik.com/ADHTML/mildang4/images/m_cont07.png?v=4"/>
+</section>
+<section class="elementor-section elementor-hidden-desktop elementor-hidden-tablet" style="background:#FEF5F2; text-align:center;">
+<img alt="" loading="lazy" src="https://www.newstopik.com/ADHTML/mildang4/images/m_cont08.png?v=2"/>
+</section>
+<section class="elementor-section elementor-hidden-desktop elementor-hidden-tablet" style="background:#000; text-align:center;">
+<img alt="" loading="lazy" src="https://www.newstopik.com/ADHTML/mildang4/images/m_cont09.png?v=4"/>
+</section>
+</div>
+<!-- 📄 하단 푸터 (Footer) -->
+<footer class="site-custom-footer">
+<div class="footer-logo">
+<img alt="아이헤이트플라잉버그스 로고" src="https://tidnwsns.adpt.kr/landing/23/mildang/files/ihateflyingbugs-white-logo.png"/>
+</div>
+<div class="footer-grid">
+<div class="footer-info">
+<p>
+					아이헤이트플라잉버그스 ㈜ | 업체명 : 밀당PT<br/>
+					사업자등록번호 : 101-86-69359 | 대표자 : 박찬용<br/>
+					학원설립 운영등록번호 : 제5962호 밀당피티(PT)원격학원<br/>
+					신고기관명 : 서울특별시 남부교육지원청
+				</p>
+</div>
+<div class="footer-info">
+<p>
+					통신판매업신고 : 2013-서울마포-1269<br/>
+					호스팅서비스 : 아이헤이트플라잉버그스 ㈜<br/>
+					주소 : 서울 영등포구 여의대로 108 파크원 타워1, 38,39층<br/>
+					고객센터 : 1899-0508 | E-mail : cs@ihateflyingbugs.com
+				</p>
+</div>
+</div>
+<div class="copyright">
+			© ihateflyingbugs all rights reserved.
+		</div>
+</footer>
+<!-- 약관 팝업 모달 -->
+<div class="modal policy" id="popup_privacy_policy">
+<div class="modal-inner">
+<div class="policy-wrap privacy">
+<div class="policy-title">개인정보 수집/이용 동의 (필수)</div>
+<div class="policy-desc">
+					당사는 밀당PT 서비스의 상담 진행을 위하여 학생의 학년, 상담신청자의 휴대전화번호를 <u>수집일로부터 1년간</u> 보유 및 이용합니다.<br/>
+					상담신청자는 이에 동의하지 않을 수 있으나, 동의 거부 시 상담 진행이 제한됩니다.
+					<div id="open_privacy_detail"><span>자세히 보기</span></div>
+</div>
+<div class="policy-button" id="button_privacy_agree">동의하고 닫기</div>
+</div>
+</div>
+</div>
+<div class="modal policy" id="popup_marketing_policy">
+<div class="modal-inner">
+<div class="policy-wrap marketing">
+<div class="policy-title">마케팅 정보 수신 동의 (선택)</div>
+<div class="policy-desc">
+					당사는 밀당PT 서비스의 상담 진행을 위해 수집한 학생의 학년, 상담신청자의 휴대전화번호를 문자메시지, 전화 등을 통하여 광고성 정보를 전달하기 위해 <u>수집일로부터 1년간</u> 이용합니다.
+				</div>
+<div class="policy-button" id="button_marketing_agree">동의하고 닫기</div>
+</div>
+</div>
+</div>
+<!-- 최하단 고정 상담 신청 폼 -->
+<div id="md_form_root">
+<div id="md_form_inner">
+<div class="upper-decoration">
+<div class="upper-decoration-item left" id="timer">
+<div class="pannel-group">
+<div class="pannel" id="minute_left">0</div>
+<div class="pannel" id="minute_right">2</div>
+</div>
+<div class="colon">:</div>
+<div class="pannel-group">
+<div class="pannel" id="second_left">4</div>
+<div class="pannel" id="second_right">3</div>
+</div>
+<div class="point">.</div>
+<div class="pannel-group">
+<div class="pannel" id="millisecond_left">1</div>
+<div class="pannel" id="millisecond_right">2</div>
+</div>
+</div>
+<div class="upper-decoration-item right" id="benefit_wrap">
+<div class="benefit-item">
+<h4>특별혜택</h4>
+<h3>10만원</h3>
+</div>
+<span>+</span>
+<div class="benefit-item">
+<h4>안심환불</h4>
+<h3>일주일</h3>
+</div>
+</div>
+</div>
+<div class="timer-bar-wrap">
+<div id="timer_bar" style="transition: width 1s linear; width: 72%;"></div>
+</div>
+<form id="joinForm" name="joinForm" onsubmit="return false;">
+<input type="hidden" value="Y"/>
+<div class="md-form-body">
+<div class="all-input-wrap">
+<div class="col-wrap">
+<select class="row-input" id="md_grade" title="자녀 학년을 선택해주세요.">
+<option disabled="" selected="selected" value="">자녀 학년 (26년도 기준)</option>
+<option value="중1">중1(초등수업불가)</option>
+<option value="중2">중2</option>
+<option value="중3">중3</option>
+<option value="고1">고1</option>
+<option value="고2">고2</option>
+<option value="고3">고3</option>
+<option value="N수생">N수생</option>
+</select>
+<input class="row-input" id="md_phone_number" maxlength="11" placeholder="연락처: 01012345678" title="11자리 숫자만 입력해주세요." type="tel"/>
+</div>
+<div class="md-subject-check-wrap">
+<div class="md-subject-check-header">
+<h6>과목 선택</h6>
+<p>(중복 가능)</p>
+</div>
+<div class="md-subject-check-inner-wrap">
+<div class="md-subject-check-item">
+<input id="md_subject_korean" type="checkbox" value="korean"/>
+<label for="md_subject_korean">국어</label>
+</div>
+<div class="md-subject-check-item">
+<input id="md_subject_english" type="checkbox" value="english"/>
+<label for="md_subject_english">영어</label>
+</div>
+<div class="md-subject-check-item">
+<input id="md_subject_math" type="checkbox" value="math"/>
+<label for="md_subject_math">수학</label>
+</div>
+</div>
+</div>
+</div>
+<button id="md_form_submit" type="submit">
+<span id="submit_glow"></span>
+<span>무료 상담 신청 ( CLICK )</span>
+<div id="button_mask"></div>
+</button>
+</div>
+<div class="md-form-tail">
+<div class="tail-col">
+<div class="policy-wrap">
+<input id="checkbox_all_policy" type="checkbox"/>
+<label for="checkbox_all_policy">전체 동의</label>
+</div>
+</div>
+<div class="tail-col">
+<div class="policy-wrap">
+<input id="checkbox_privacy_policy" type="checkbox"/>
+<label for="checkbox_privacy_policy">(필수)개인정보 동의</label>
+<a href="#popup_privacy_policy">(보기)</a>
+</div>
+<div class="policy-wrap">
+<input id="checkbox_marketing_policy" type="checkbox" value="Y"/>
+<label for="checkbox_marketing_policy">(선택)마케팅 동의</label>
+<a href="#popup_marketing_policy">(보기)</a>
+</div>
+</div>
+</div>
+</form>
+</div>
+</div>
+<!-- 자바스크립트 로직 -->
+
+<div aria-hidden="true" class="pt-modal-backdrop" id="pt-actual-form"><div aria-label="밀당PT 상담 신청" aria-modal="true" class="pt-modal-dialog" role="dialog"><div class="pt-modal-header"><span>밀당PT 무료 상담 신청</span><button class="pt-modal-close" type="button">닫기 ✕</button></div><iframe class="pt-provider-form" frameborder="0" height="410" loading="eager" src="https://potly.kr/js/form/iframe.php?width=800&amp;cid=O6g2Erh5xu&amp;sid=O6g2&amp;form=my2form125&amp;ver=1&amp;c1=0&amp;c2=0&amp;c3=0&amp;c4=0&amp;btn=&amp;autoHeight=359" title="밀당PT 제휴사 공식 상담신청폼" width="100%"></iframe></div></div><script>
+(function(){
+const modal=document.getElementById('pt-actual-form');
+function openForm(){modal.dataset.open='true';modal.setAttribute('aria-hidden','false');document.body.classList.add('pt-modal-open');}
+function closeForm(){modal.dataset.open='false';modal.setAttribute('aria-hidden','true');document.body.classList.remove('pt-modal-open');}
+const join=document.getElementById('joinForm');
+join.addEventListener('submit',function(e){e.preventDefault();openForm();});
+join.querySelectorAll('input,select,button').forEach(function(el){
+  el.addEventListener('pointerdown',function(e){e.preventDefault();openForm();});
+  el.addEventListener('focus',function(e){if(e.isTrusted){openForm();el.blur();}});
+});
+modal.querySelector('.pt-modal-close').addEventListener('click',closeForm);
+modal.addEventListener('click',function(e){if(e.target===modal)closeForm();});
+// Original privacy and marketing detail links remain operable without the old jQuery modal plugin.
+document.querySelectorAll('a[href^="#popup_"]').forEach(function(a){
+ a.addEventListener('click',function(e){e.preventDefault();const popup=document.querySelector(a.getAttribute('href'));if(popup)popup.dataset.visible='true';});
+});
+document.querySelectorAll('.modal.policy .policy-button').forEach(function(button){
+ button.addEventListener('click',function(){const popup=button.closest('.modal.policy');if(popup)popup.dataset.visible='false';});
+});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeForm();});
+// Keep source timer's visual behavior; it is a presentation timer, not a real application deadline.
+let distance=178000;
+const bar=document.getElementById('timer_bar');
+setInterval(function(){
+ if(distance<=0)distance=178000;
+ const min=Math.floor(distance/60000), sec=Math.floor((distance%60000)/1000),cent=Math.floor((distance%1000)/10);
+ const write=(id,t)=>{const el=document.getElementById(id);if(el)el.textContent=t;};
+ const mm=String(min).padStart(2,'0'),ss=String(sec).padStart(2,'0'),cc=String(cent).padStart(2,'0');
+ write('minute_left',mm[0]);write('minute_right',mm[1]);write('second_left',ss[0]);write('second_right',ss[1]);write('millisecond_left',cc[0]);write('millisecond_right',cc[1]);
+ if(bar)bar.style.width=(distance/178000*100)+'%';distance-=50;
+},50);
+})();
+</script></body></html>
