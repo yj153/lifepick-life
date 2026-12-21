@@ -1,17 +1,14 @@
-2026-12-21 LifePick 개인회생 SNS용 최종본
+2026-12-21 LifePick 개인회생 SNS 랜딩 PC 우측 고정 CTA·footer 여백 수정
 
-업로드 위치:
-https://lifepick.life/recovery/
+GitHub 저장소: yj153/lifepick-life (main)
+압축 해제 후 recovery/ 폴더를 저장소 루트에 드래그하여 덮어업로드.
 
-GitHub lifepick-life 저장소 루트의 Upload files 화면에서
-압축을 해제한 뒤 recovery 폴더 자체를 드래그해서 덮어업로드하세요.
+주소: https://lifepick.life/recovery/
+PC(1024px 이상): 본문 우측에 따라오는 고정 상담 CTA
+모바일/태블릿: 하단 고정 상담 CTA 유지
+문의 하단 불필요한 여백 축소
 
-알바리치 연동:
-홍보 URL: https://albarich.com/pt/Hu1WyViHN6
-iframe: https://albarich.com/intro/_frm/index.php?code=Hu1WyViHN6
-
-하단:
-문의 : mil9bil@gmail.com | 개인정보처리방침 | 이용안내
-
-삭제:
-랜딩페이지 제작 19만원부터 문의 문구
+변경: recovery/index.html (CSS)
+유지: recovery/apply/index.html, recovery/privacy/index.html, recovery/terms/index.html
+알바리치 iframe: https://albarich.com/intro/_frm/index.php?code=Hu1WyViHN6
+Footer: 문의 : mil9bil@gmail.com | 개인정보처리방침 | 이용안내
