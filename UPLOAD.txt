@@ -1,19 +1,17 @@
-2026-12-21 LifePick 자동차 카슐랭 장기렌트 수정 최종본
+2026-12-21 LifePick 개인회생 SNS용 최종본
 
 업로드 위치:
-https://lifepick.life/car/
+https://lifepick.life/recovery/
 
 GitHub lifepick-life 저장소 루트의 Upload files 화면에서
-압축 해제 후 'car' 폴더 자체를 드래그해서 덮어업로드하세요.
+압축을 해제한 뒤 recovery 폴더 자체를 드래그해서 덮어업로드하세요.
 
-장기렌트 동작:
-- 메인 장기렌트 카드
-- PC 우측 장기렌트 고정 CTA
-- 모바일 하단 견적 CTA
-위 3곳 모두:
-https://albarich.com/pt/ZzERRt1EC0
+알바리치 연동:
+홍보 URL: https://albarich.com/pt/Hu1WyViHN6
+iframe: https://albarich.com/intro/_frm/index.php?code=Hu1WyViHN6
 
-즉, LifePick에서 바로 iframe 신청폼을 띄우지 않고
-알바리치 홍보 URL을 통해 카슐랭 랜딩/견적 절차로 이동합니다.
+하단:
+문의 : mil9bil@gmail.com | 개인정보처리방침 | 이용안내
 
-기존 /car/rent/apply/ 직접 iframe 페이지는 제거했습니다.
+삭제:
+랜딩페이지 제작 19만원부터 문의 문구
