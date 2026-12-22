@@ -158,3 +158,11 @@ footer .footer-contact a{color:#f3c989;text-decoration:underline;text-underline-
 .bottom-info .cost-info p{margin:0;font-size:15px;line-height:1.8}
 .bottom-info .cost-info.maintenance-info{margin-top:14px;padding-top:14px;border-top:1px solid rgba(40,55,35,.22)}
 @media(max-width:640px){.bottom-info .desktop-info-break{display:none}.bottom-info .cost-info p{font-size:14px;line-height:1.75}}
+
+/* 2026-12-22: Marketing consultation, preserving the existing premium theme. */
+.service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.marketing-card{background:linear-gradient(160deg,#f1efe4,#e9e4d6)}
+.marketing-fields[hidden],.field[hidden]{display:none!important}
+.marketing-fields{border:1px solid #d8c29c;background:#f7f2e8;border-radius:13px;padding:15px 15px 0;margin:0 0 18px}
+.field-help{color:#526254;font-size:13px;line-height:1.55;margin:8px 0 0}
+@media(max-width:680px){.service-grid{grid-template-columns:1fr}.marketing-fields{padding:13px 12px 0}}
