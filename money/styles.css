@@ -264,3 +264,37 @@ body{
 /* Ensure portrait imagery resolves correctly in fluid mobile aspect-ratio stages. */
 .money-fresh-hero .fresh-photo-stage{position:relative!important}
 .money-fresh-hero .fresh-photo-stage img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important}
+
+/* 2026-12-23 final: full-bleed photographs, compact 75/25 hero, no blank separator. */
+@media (min-width:901px){
+  .money-fresh-hero .fresh-photo-stage{height:375px!important;min-height:0!important;aspect-ratio:auto!important;flex:0 0 375px!important;display:block!important;background:transparent!important}
+  .money-fresh-hero .fresh-photo-stage img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:center 15%!important;display:block!important}
+  .money-fresh-hero.policy-fresh .fresh-photo-stage img{object-position:center center!important}
+  .money-fresh-hero .fresh-hero-info{min-height:0!important;height:92px!important;flex:0 0 92px!important;padding:10px 17px!important;gap:3px!important;justify-content:center!important}
+  .money-fresh-hero .fresh-eyebrow{font-size:11px!important;line-height:1.22!important}
+  .money-fresh-hero .fresh-title{font-size:25px!important;line-height:1.16!important}
+  .money-fresh-hero .fresh-benefit{padding:3px 7px!important;font-size:12px!important;line-height:1.2!important}
+  .money-fresh-hero .fresh-detail{font-size:11px!important;line-height:1.2!important}
+  .money-fresh-hero .fresh-footer{height:51px!important;flex:0 0 51px!important;padding:7px 14px!important;align-items:center!important}
+  .money-fresh-hero .fresh-footer strong{padding:9px 12px!important;font-size:13px!important}
+  /* PC right sticky cards: full-bleed and much higher photo share; no letterboxing. */
+  .money-fresh-side .fresh-side-photo,.money-fresh-side.policy-fresh-side .fresh-side-photo{height:180px!important;display:block!important;background:transparent!important;position:relative!important}
+  .money-fresh-side .fresh-side-photo img{width:100%!important;height:100%!important;object-fit:cover!important;object-position:center 20%!important}
+  .money-fresh-side.policy-fresh-side .fresh-side-photo img{object-position:center center!important}
+  .money-fresh-side .fresh-side-info{padding:8px 10px 10px!important;gap:3px!important}
+  .money-fresh-side .fresh-side-label{font-size:10px!important}
+  .money-fresh-side .fresh-side-title{font-size:15px!important;line-height:1.18!important}
+  .money-fresh-side .fresh-side-benefit{font-size:11px!important}
+  .money-fresh-side .fresh-side-btn{padding:8px 6px!important;font-size:12px!important;margin-top:3px!important}
+}
+/* Phones: edge-to-edge picture; preserve main subject while eliminating visible gaps. */
+@media (max-width:900px){
+  .money-fresh-hero .fresh-photo-stage{position:relative!important;aspect-ratio:1/1!important;height:auto!important;min-height:0!important;background:transparent!important}
+  .money-fresh-hero .fresh-photo-stage img{object-fit:cover!important;object-position:center 15%!important}
+  .money-fresh-hero.policy-fresh .fresh-photo-stage img{object-position:center center!important}
+  .money-fresh-hero .fresh-hero-info{min-height:0!important;padding:12px 16px 10px!important;gap:4px!important}
+  .money-fresh-hero .fresh-footer{padding:8px 12px!important}
+}
+/* Never let borders, inline descenders or image backgrounds create a white rule. */
+.money-fresh-hero .fresh-photo-stage,.money-fresh-hero .fresh-photo-stage img{border:none!important;margin:0!important;padding:0!important;line-height:0!important}
+.money-fresh-hero .fresh-hero-info{margin:0!important;border:0!important}
