@@ -298,3 +298,83 @@ body{
 /* Never let borders, inline descenders or image backgrounds create a white rule. */
 .money-fresh-hero .fresh-photo-stage,.money-fresh-hero .fresh-photo-stage img{border:none!important;margin:0!important;padding:0!important;line-height:0!important}
 .money-fresh-hero .fresh-hero-info{margin:0!important;border:0!important}
+
+
+/* 2026-12-23 FINAL — concise gold benefits, balanced text and truly aligned CTAs.
+   Keep the existing approved photo stages and product listing unchanged. */
+.hero-grid{align-items:stretch!important}
+.money-fresh-hero{height:100%!important}
+.money-fresh-hero .fresh-hero-info{
+  text-align:center!important;align-items:center!important;
+  justify-content:center!important;gap:5px!important;
+  flex:1 1 auto!important;min-height:145px!important;
+  padding:13px 17px!important;
+}
+.money-fresh-hero .fresh-title{text-align:center!important;word-break:keep-all!important}
+.money-fresh-hero .fresh-eyebrow{text-align:center!important}
+.money-fresh-hero .fresh-benefit-row{display:flex!important;align-items:center!important;justify-content:center!important;gap:7px!important;flex-wrap:wrap!important}
+.money-fresh-hero .fresh-benefit-chip{
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  background:#f1cf89!important;color:#4b2c14!important;border-radius:7px!important;
+  padding:5px 10px!important;font-size:13px!important;font-weight:900!important;
+  line-height:1.2!important;white-space:nowrap!important;
+}
+.money-fresh-hero .fresh-detail{
+  text-align:center!important;color:#fff!important;
+  font-size:13px!important;font-weight:800!important;line-height:1.4!important;
+  word-break:keep-all!important;
+}
+.money-fresh-hero .fresh-footer{
+  flex:0 0 54px!important;height:54px!important;margin-top:auto!important;
+  display:flex!important;align-items:center!important;justify-content:stretch!important;
+  padding:6px 12px 10px!important;
+}
+.money-fresh-hero .fresh-footer strong{
+  display:flex!important;align-items:center!important;justify-content:center!important;
+  width:100%!important;height:100%!important;
+  font-size:15px!important;padding:7px 10px!important;border-radius:9px!important;
+}
+/* Keep two fixed sidebar CTAs at consistent bottom positions within their own cards. */
+.money-fresh-side .fresh-side-info{align-items:center!important;text-align:center!important;gap:4px!important;padding:9px 10px 10px!important}
+.money-fresh-side .fresh-side-title{text-align:center!important}
+.money-fresh-side .fresh-side-benefit{display:inline-block!important;border-radius:6px!important;background:#f1cf89!important;color:#4b2c14!important;padding:3px 7px!important;font-weight:900!important}
+.money-fresh-side .fresh-side-detail{font-size:11px!important;line-height:1.2!important;color:#fff!important;font-weight:700!important;text-align:center!important;word-break:keep-all!important}
+.money-fresh-side .fresh-side-btn{width:100%!important;margin-top:5px!important}
+/* Mobile fixed two-column bar: distinct service colors and matched CTA baseline. */
+.mobile-fixed{background:#102633!important;gap:3px!important;align-items:stretch!important;padding:4px 4px max(4px,env(safe-area-inset-bottom))!important}
+.mobile-fixed a{min-width:0!important;display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:flex-start!important;gap:3px!important;border-radius:9px!important;padding:9px 11px!important}
+.mobile-fixed a:first-of-type{background:#76273d!important;border:1px solid #cfad72!important}
+.mobile-fixed a:last-of-type{background:#14558c!important;border:1px solid #6699c6!important}
+.mobile-fixed small{color:#f5dbab!important;font-weight:700!important;font-size:10px!important}
+.mobile-fixed b{color:#fff!important;font-size:15px!important;line-height:1.25!important;word-break:keep-all!important}
+.mobile-fixed .mobile-hook{font-size:10px!important;line-height:1.25!important;font-style:normal!important;color:#f5dbab!important;font-weight:700!important;word-break:keep-all!important}
+.mobile-fixed a span{margin-top:auto!important;color:#fff!important;font-weight:900!important;font-size:12px!important;padding-top:5px!important}
+.mobile-fixed button{width:29px!important;height:29px!important;right:6px!important;top:-25px!important;font-size:21px!important}
+@media(min-width:901px){
+ .money-fresh-hero .fresh-photo-stage{height:375px!important;flex:0 0 375px!important}
+ .money-fresh-hero .fresh-hero-info{height:auto!important;flex:1 1 145px!important;min-height:145px!important}
+ .money-fresh-hero .fresh-footer{flex:0 0 54px!important;height:54px!important}
+}
+@media(max-width:900px){
+ .money-fresh-hero .fresh-hero-info{min-height:145px!important;padding:13px 15px!important}
+ .money-fresh-hero .fresh-footer{height:52px!important;flex:0 0 52px!important}
+ body{padding-bottom:123px!important}
+}
+@media(max-width:480px){
+ .money-fresh-hero .fresh-hero-info{min-height:135px!important;padding:12px 12px!important}
+ .money-fresh-hero .fresh-title{font-size:clamp(23px,6vw,29px)!important}
+ .money-fresh-hero .fresh-benefit-chip{font-size:12px!important;padding:5px 8px!important}
+ .money-fresh-hero .fresh-detail{font-size:12px!important}
+ .money-fresh-hero .fresh-footer{padding:5px 10px 8px!important}
+ .mobile-fixed a{padding:8px 9px!important}
+ .mobile-fixed b{font-size:14px!important}
+ .mobile-fixed .mobile-hook{font-size:10px!important}
+}
+
+/* Equal PC right-sidebar cards: matching button baselines despite different title lengths. */
+@media(min-width:901px){
+ .sticky .money-fresh-side{height:330px!important}
+ .money-fresh-side .fresh-side-photo{flex:0 0 180px!important}
+ .money-fresh-side .fresh-side-info{flex:1 1 auto!important;min-height:0!important;justify-content:flex-start!important}
+ .money-fresh-side .fresh-side-btn{margin-top:auto!important}
+}
