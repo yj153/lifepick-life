@@ -1,0 +1,5 @@
+LifePick MONEY Footer only update (2026-12-23)
+GitHub repository root: upload money/ folder as-is.
+Footer: remove price-change note and operator info menu.
+Terms: remove empty operator info section; retain affiliate marketing disclosure.
+All products, images and CPA/CPS links untouched.
