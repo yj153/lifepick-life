@@ -1,0 +1,1 @@
+/* LifePick root homepage. Static navigation is functional without JavaScript. */

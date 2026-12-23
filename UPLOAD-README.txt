@@ -1,19 +1,7 @@
-lifepick-life 저장소 루트 전체 업로드용입니다.
+LifePick.life 메인 루트 업로드용
 
-압축을 풀면 보이는 항목 전체를 GitHub lifepick-life 저장소 메인 화면에 드래그 업로드하세요.
-
-포함:
-- nns/ : 넥센타이어 네이버용 랜딩
-- UPLOAD-README.txt
-- CHECKLIST.txt
-
-중요:
-- 루트 index.html 없음
-- CNAME 없음
-- 루트 privacy/terms 없음
-- 기존 lifepick.life 메인 영향 없음
-
-업로드 후 확인:
-https://lifepick.life/nns/
-https://lifepick.life/nns/privacy/
-https://lifepick.life/nns/terms/
+압축을 풀면 나오는 index.html, styles-home.css, script-home.js, assets/ 폴더를 GitHub 저장소 최상위로 업로드하세요.
+기존 CNAME, healthy/, edu/, cert/, car/, money/, dkcc/, sbath/, web/, privacy/, terms/ 폴더를 삭제하거나 덮어쓰지 마세요.
+실제 주소: https://lifepick.life/
+주요 카테고리: money → edu → cert → car
+상단 상품 고지 유지. 신규 페이지는 기존 루트의 index.html을 대체합니다.
